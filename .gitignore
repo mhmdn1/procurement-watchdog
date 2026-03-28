@@ -1,0 +1,32 @@
+# Secrets
+.env
+
+# Large data files
+data/
+
+# Generated outputs
+output/
+models/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.pkl
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+*.ipynb_checkpoints/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/tsconfig.tsbuildinfo
+
+# OS
+.DS_Store
+Thumbs.db
